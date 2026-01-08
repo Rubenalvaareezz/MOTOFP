@@ -1,0 +1,2 @@
+from Motofp import *
+ruta = ""
